@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  /* ===== Primary Colors ===== */
+  --color-primary: #429ea6;
+  --color-primary-dark: #2e7d87;
+  --color-primary-light: #c3fff5;
+
+  /* ===== Backgrounds ===== */
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+
+  /* ===== Text ===== */
+  --color-text-primary: #153b50;
+  --color-text-secondary: #64748b;
+
+  /* ===== Borders ===== */
+  --color-border: #d1d5db;
+
+  /* ===== Shadows ===== */
+  --shadow-primary: rgba(66, 158, 166, 0.5);
+  --shadow-input: rgba(0, 0, 0, 0.25);
+}
+html,
+body,
+#root {
+  height: 100vh;
+}
+
+button {
+  cursor: pointer;
+}
